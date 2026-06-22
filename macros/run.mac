@@ -1,0 +1,9 @@
+/run/numberOfThreads 1
+/det/setNumStacks 3
+/run/initialize
+/run/printProgress 100000
+/control/verbose 1
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+/run/beamOn 100000

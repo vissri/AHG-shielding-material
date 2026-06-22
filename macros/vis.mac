@@ -1,0 +1,10 @@
+/run/initialize
+
+/vis/open OGL
+/vis/viewer/set/style surface
+/vis/drawVolume
+/vis/scene/add/axes 0 0 0 2 cm
+/vis/viewer/set/autoRefresh true
+/vis/viewer/zoom 1.4
+
+/control/execute run.mac

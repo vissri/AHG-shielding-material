@@ -1,0 +1,7 @@
+Total events = 100000
+Transmitted = 99893
+Backscattered = 21
+Absorbed_or_not_escaped = 86
+Transmission fraction = 0.99893
+Backscatter fraction = 0.00021
+Absorbed fraction = 0.00086

@@ -1,0 +1,35 @@
+Total escaped protons recorded = 99914
+Transmitted = 99893
+Backscattered = 21
+Transmitted fraction among recorded exits = 0.999790
+Backscattered fraction among recorded exits = 0.000210
+
+--- Transmitted ---
+Count = 99893
+Kinetic energy: mean = 13.538173 MeV
+Kinetic energy: std  = 0.126948 MeV
+Kinetic energy: min  = 2.515810 MeV
+Kinetic energy: max  = 14.452800 MeV
+Theta: mean = 1.125056 deg
+Theta: std  = 1.857184 deg
+Theta: min  = 0.004261 deg
+Theta: max  = 87.426800 deg
+Phi: mean = 0.045421 deg
+Phi: std  = 103.925256 deg
+Phi: min  = -179.993000 deg
+Phi: max  = 179.991000 deg
+
+--- Backscattered ---
+Count = 21
+Kinetic energy: mean = 8.536979 MeV
+Kinetic energy: std  = 2.196599 MeV
+Kinetic energy: min  = 4.778160 MeV
+Kinetic energy: max  = 12.169200 MeV
+Theta: mean = 124.723514 deg
+Theta: std  = 21.596077 deg
+Theta: min  = 93.430900 deg
+Theta: max  = 170.556000 deg
+Phi: mean = 24.835819 deg
+Phi: std  = 86.521227 deg
+Phi: min  = -142.734000 deg
+Phi: max  = 145.412000 deg
